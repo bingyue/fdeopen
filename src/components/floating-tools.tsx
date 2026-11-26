@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { GroupChat } from './group-chat';
 import { usePathname } from 'next/navigation';
 import { useId, useRef, useState } from 'react';
 import { ArrowUp, ArrowUpRight, Check, Copy, MessageCircle, QrCode, Share2, X } from 'lucide-react';
@@ -157,6 +158,7 @@ function FloatingToolsBar() {
           <QrCode size={20} strokeWidth={1.7} aria-hidden="true" />
           <span>关注我们</span>
         </button>
+        <GroupChat floating />
         <button
           type="button"
           className="media-float-trigger media-float-top"

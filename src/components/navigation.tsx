@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { GroupChat } from './group-chat';
 import { LoginLink } from './login-link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef } from 'react';
@@ -170,7 +171,7 @@ export function SiteNavigation({
             加入实战社群
           </TrackedLink>
         )}
-        <Link href="/contribute">投稿 / 合作</Link>
+        <GroupChat />
         {loggedIn ? <Link href="/dashboard">我的工作台</Link> : <LoginLink>账号登录</LoginLink>}
       </nav>
     </details>

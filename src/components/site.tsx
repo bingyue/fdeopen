@@ -1,3 +1,4 @@
+import { GroupChat } from './group-chat';
 import Link from 'next/link';
 import { EcosystemLinks } from './marketing/promos';
 import { TrackedLink } from './marketing/tracking';
@@ -5,7 +6,6 @@ import { book, membership, placements } from '@/lib/marketing/config';
 import {
   ArrowUpRight,
   ArrowRight,
-  Plus,
   Search,
   Layers,
   BookOpen,
@@ -63,12 +63,7 @@ export function Header({ user }: { user: User | null }) {
             <Link href="/search" className="icon-link" aria-label="全站搜索">
               <Search size={19} />
             </Link>
-            <Button asChild size="sm" variant="secondary">
-              <Link href="/contribute">
-                <Plus size={15} />
-                投稿 / 合作
-              </Link>
-            </Button>
+            <GroupChat />
             {user ? (
               <Link className="login-link" href="/dashboard" aria-label="我的工作台">
                 <span className="avatar avatar-sm">{user.name.slice(0, 1)}</span>
