@@ -141,7 +141,7 @@ describe('catalog integrity and actual workflows', () => {
     ).toBe(0);
     expect(await toggle(member, r!.id, 'bookmark')).toEqual({ active: false });
     await updateProfile(member, {
-      name: '示例开发者',
+      name: '体验开发者',
       bio: '个人简介',
       tags: ['RAG'],
       contact: 'TOP_SECRET_CONTACT',
@@ -153,7 +153,7 @@ describe('catalog integrity and actual workflows', () => {
     expect(JSON.stringify(await developer(member.handle))).not.toContain('TOP_SECRET_CONTACT');
     expect(JSON.stringify(await developers())).not.toContain('TOP_SECRET_CONTACT');
     await updateProfile(member, {
-      name: '示例开发者',
+      name: '体验开发者',
       bio: '个人简介',
       tags: ['RAG'],
       contact: 'TOP_SECRET_CONTACT',

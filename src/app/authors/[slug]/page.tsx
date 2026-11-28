@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         title: a.name + '的文章',
         description: a.bio,
         alternates: { canonical: '/authors/' + slug },
-        robots: a.is_example ? { index: false } : undefined,
+        ...(a.is_example ? { robots: { index: false } } : {}),
       }
     : {};
 }
@@ -32,7 +32,7 @@ export default async function AuthorPage({
   return (
     <div className="media-container media-page">
       <div className="channel-heading">
-        <span className="media-eyebrow">AUTHOR / {a.is_example ? '示例作者' : '作者主页'}</span>
+        <span className="media-eyebrow">AUTHOR / 作者主页</span>
         <h1>{a.name}</h1>
         <p>{a.title}</p>
         <p>{a.bio}</p>

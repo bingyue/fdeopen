@@ -1,3 +1,5 @@
+import { cache } from 'react';
+import { positiveInteger } from './pagination';
 import { randomUUID, randomBytes, createHash } from 'node:crypto';
 import { z } from 'zod';
 import { db, type DB } from './db';
@@ -51,27 +53,25 @@ async function staff(user: User, database: DB, editor = false) {
   if (!role || (editor && role === 'author')) throw new AppError('需要相应的媒体编辑权限', 403);
   return role;
 }
-export async function mediaList(
-  options: {
-    channel?: Channel;
-    q?: string;
-    category?: string;
-    tag?: string;
-    author?: string;
-    topic?: string;
-    industry?: string;
-    scenario?: string;
-    technology?: string;
-    page?: number;
-    limit?: number;
-    featured?: boolean;
-    breaking?: boolean;
-    home?: boolean;
-    popular?: boolean;
-  } = {},
-) {
-  const database = await db(),
-    values: unknown[] = [];
+export type MediaListOptions = {
+  channel?: Channel;
+  q?: string;
+  category?: string;
+  tag?: string;
+  author?: string;
+  topic?: string;
+  industry?: string;
+  scenario?: string;
+  technology?: string;
+  page?: number;
+  limit?: number;
+  featured?: boolean;
+  breaking?: boolean;
+  home?: boolean;
+  popular?: boolean;
+};
+function mediaQuery(options: MediaListOptions) {
+  const values: unknown[] = [];
   const clauses = [publicMedia];
   const add = (sql: string, value: unknown) => {
     values.push(value);
@@ -96,24 +96,53 @@ export async function mediaList(
   if (options.featured) clauses.push('p.featured');
   if (options.breaking) clauses.push('p.breaking');
   if (options.home) clauses.push('p.home_rank>0');
-  const where = clauses.join(' AND ');
-  const [{ count }] = await database.query<{ count: number }>(
-    `SELECT count(*)::int AS count FROM media_posts p ${joins} WHERE ${where}`,
-    values,
-  );
-  const limit = Math.min(24, Math.max(1, Math.floor(options.limit || 12)));
-  const pages = Math.max(1, Math.ceil(count / limit));
-  const page = Math.min(pages, Math.max(1, Math.floor(options.page || 1)));
-  const rows = await database.query<PublicPost>(
-    `SELECT ${publicColumns},'' AS body,${summaryDetails},
-    (SELECT count(*)::int FROM media_views v WHERE v.post_id=p.id) AS views
+  return { where: clauses.join(' AND '), values };
+}
+async function mediaRows(
+  options: MediaListOptions,
+  where: string,
+  values: unknown[],
+  limit: number,
+  offset = 0,
+) {
+  const rows = await (
+    await db()
+  ).query<PublicPost>(
+    `SELECT ${publicColumns},'' AS body,${summaryDetails}${options.popular ? ',(SELECT count(*)::int FROM media_views v WHERE v.post_id=p.id) AS views' : ''}
     FROM media_posts p ${joins} WHERE ${where}
     ORDER BY ${options.popular ? 'views DESC,' : ''}${options.home ? 'p.home_rank ASC,' : ''}p.published_at DESC,p.id
     LIMIT $${values.length + 1} OFFSET $${values.length + 2}`,
-    [...values, limit, (page - 1) * limit],
+    [...values, limit, offset],
   );
-  return { rows: dates(rows), count, pages, page };
+  return dates(rows);
 }
+export async function mediaList(options: MediaListOptions = {}) {
+  const { where, values } = mediaQuery(options);
+  // A category/author display join is unnecessary when counting posts, except for author filtering.
+  const [{ count }] = await (
+    await db()
+  ).query<{ count: number }>(
+    `SELECT count(*)::int AS count FROM media_posts p ${options.author ? 'LEFT JOIN media_authors a ON a.id=p.author_id' : ''} WHERE ${where}`,
+    values,
+  );
+  const limit = positiveInteger(options.limit, 12, 24);
+  const pages = Math.max(1, Math.ceil(count / limit));
+  const page = Math.min(pages, positiveInteger(options.page));
+  return {
+    rows: await mediaRows(options, where, values, limit, (page - 1) * limit),
+    count,
+    pages,
+    page,
+  };
+}
+// Recommendation slots need bounded summaries, not a full pagination count.
+export async function mediaPreview(options: Omit<MediaListOptions, 'page'> = {}) {
+  const { where, values } = mediaQuery(options);
+  return { rows: await mediaRows(options, where, values, positiveInteger(options.limit, 4, 24)) };
+}
+export const mediaTopics = cache(async () =>
+  (await db()).query<Topic>('SELECT * FROM media_topics WHERE published ORDER BY title'),
+);
 export async function mediaPost(slug: string): Promise<PublicPost | null> {
   const [row] = await (
     await db()
@@ -134,7 +163,7 @@ export async function mediaRedirect(path: string) {
   );
   return row ? postPath(row) : null;
 }
-export async function mediaTaxonomy() {
+export const mediaTaxonomy = cache(async () => {
   const database = await db();
   const [categories, tags, authors, topics] = await Promise.all([
     database.query<Taxonomy>('SELECT * FROM media_categories ORDER BY name'),
@@ -145,7 +174,7 @@ export async function mediaTaxonomy() {
     database.query<Topic>('SELECT * FROM media_topics WHERE published ORDER BY title'),
   ]);
   return { categories, tags, authors, topics };
-}
+});
 export async function caseFilters() {
   return (await db()).query<{ industry: string; scenario: string; technology: string }>(
     `SELECT DISTINCT p.details->>'industry' AS industry,p.details->>'scenario' AS scenario,p.details->>'technology' AS technology FROM media_posts p WHERE p.channel='cases' AND ${publicMedia}`,

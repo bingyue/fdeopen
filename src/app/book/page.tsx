@@ -9,13 +9,13 @@ import {
   CommunityPromoCard,
 } from '@/components/marketing/promos';
 import { TrackedLink } from '@/components/marketing/tracking';
-import { mediaList } from '@/lib/media-service';
+import { mediaPreview } from '@/lib/media-service';
 import { PostCard } from '@/components/media';
 
 export const metadata = marketingMetadata('book');
 export default async function BookPage() {
   if (!book.enabled) notFound();
-  const related = await mediaList({ channel: 'cases', limit: 3 });
+  const related = await mediaPreview({ channel: 'cases', limit: 3 });
   return (
     <div className="media-container marketing-page book-page">
       <script
@@ -36,6 +36,8 @@ export default async function BookPage() {
         <a href="#author">认识作者</a>
         <a href="#companion">配套资源</a>
         <a href="#buy">正版购买</a>
+        <a href="https://fdechina.ai/book">FDE中国图书专题</a>
+        <Link href="/follow">关注公众号</Link>
       </nav>
       <section className="marketing-section" id="value">
         <span className="marketing-eyebrow">FROM DISCOVERY TO DELIVERY</span>

@@ -1,13 +1,14 @@
 import type { MetadataRoute } from 'next';
+import { knowledgeSitemapEntries } from '@/lib/knowledge/seo';
 import { book, membership } from '@/lib/marketing/config';
 import { db } from '@/lib/db';
-import { siteUrl, isDemo } from '@/lib/config';
+import { siteUrl, isSearchIndexable } from '@/lib/config';
 import { kinds, resourcePath, type Resource } from '@/lib/types';
 import { publicMedia } from '@/lib/media-service';
 import { channels, postPath, type MediaPost } from '@/lib/media-model';
 export const dynamic = 'force-dynamic';
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  if (isDemo()) return [];
+  if (!isSearchIndexable()) return [];
   const database = await db();
   const [resources, cs, profiles, posts, authors, topics, tags] = await Promise.all([
     database.query<Resource>("SELECT kind,slug,updated_at FROM resources WHERE status='published'"),
@@ -25,11 +26,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     database.query<{ slug: string }>('SELECT slug FROM media_tags'),
   ]);
   return [
+    ...knowledgeSitemapEntries(),
     ...[
       '',
       '/collections',
       '/developers',
       '/about',
+      '/follow',
       ...(book.enabled ? ['/book'] : []),
       ...(membership.enabled ? ['/membership'] : []),
       '/community',

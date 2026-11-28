@@ -400,7 +400,7 @@
   letter-spacing: 1.6px;
   color: var(--media-blue);
 }
-.lead-content h1 {
+.lead-content .lead-heading {
   font-family: 'Songti SC', 'STSong', serif;
   font-size: 36px;
   line-height: 1.45;
@@ -474,7 +474,7 @@
   overflow-wrap: anywhere;
 }
 .post-card h3 a:hover,
-.lead-content h1 a:hover,
+.lead-content .lead-heading a:hover,
 .popular-item a:hover {
   color: var(--media-blue);
 }
@@ -1598,7 +1598,7 @@
   .front-cover {
     gap: 24px;
   }
-  .lead-content h1 {
+  .lead-content .lead-heading {
     font-size: 30px;
   }
   .post-compact h3 {
@@ -1690,7 +1690,7 @@
     grid-template-columns: 1fr;
     gap: 28px;
   }
-  .lead-content h1 {
+  .lead-content .lead-heading {
     font-size: 29px;
   }
   .lead-content > p {
@@ -1877,7 +1877,7 @@
   .lead-content {
     padding-top: 18px;
   }
-  .lead-content h1 {
+  .lead-content .lead-heading {
     font-size: 27px;
   }
   .editorial-cover.large {

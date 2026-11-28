@@ -1,0 +1,1518 @@
+{
+  "label": "after",
+  "checkedAt": "2026-11-27T17:14:38.739Z",
+  "environment": "Production standalone, isolated local PGlite, warm server cache, cold browser cache, no throttling",
+  "routes": [
+    {
+      "route": "/",
+      "median": {
+        "ttfb": 26,
+        "lcp": 80,
+        "cls": 0,
+        "longTasks": 0,
+        "htmlBytes": 20519,
+        "resourceBytes": 190560,
+        "jsBytes": 156236,
+        "imageBytes": 8244,
+        "requests": 16,
+        "rscRequests": 0
+      },
+      "samples": [
+        {
+          "ttfb": 52,
+          "lcp": 1268,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 20519,
+          "resourceBytes": 190560,
+          "jsBytes": 156236,
+          "imageBytes": 8244,
+          "requests": 16,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/image?url=%2Fmarketing%2Fbook-cover.png&w=256&q=75",
+              "bytes": 8244,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/api/marketing/events",
+              "bytes": 0,
+              "type": "fetch"
+            }
+          ]
+        },
+        {
+          "ttfb": 26,
+          "lcp": 80,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 20519,
+          "resourceBytes": 190560,
+          "jsBytes": 156236,
+          "imageBytes": 8244,
+          "requests": 16,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/image?url=%2Fmarketing%2Fbook-cover.png&w=256&q=75",
+              "bytes": 8244,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/api/marketing/events",
+              "bytes": 0,
+              "type": "fetch"
+            }
+          ]
+        },
+        {
+          "ttfb": 22,
+          "lcp": 76,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 20519,
+          "resourceBytes": 190560,
+          "jsBytes": 156236,
+          "imageBytes": 8244,
+          "requests": 16,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/image?url=%2Fmarketing%2Fbook-cover.png&w=256&q=75",
+              "bytes": 8244,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/api/marketing/events",
+              "bytes": 0,
+              "type": "fetch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/insights",
+      "median": {
+        "ttfb": 22,
+        "lcp": 72,
+        "cls": 0,
+        "longTasks": 0,
+        "htmlBytes": 12352,
+        "resourceBytes": 184463,
+        "jsBytes": 158383,
+        "imageBytes": 0,
+        "requests": 15,
+        "rscRequests": 0
+      },
+      "samples": [
+        {
+          "ttfb": 14,
+          "lcp": 64,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 12352,
+          "resourceBytes": 184463,
+          "jsBytes": 158383,
+          "imageBytes": 0,
+          "requests": 15,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/page-06c404fff5d88579.js",
+              "bytes": 2147,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            }
+          ]
+        },
+        {
+          "ttfb": 22,
+          "lcp": 72,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 12352,
+          "resourceBytes": 184463,
+          "jsBytes": 158383,
+          "imageBytes": 0,
+          "requests": 15,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/page-06c404fff5d88579.js",
+              "bytes": 2147,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            }
+          ]
+        },
+        {
+          "ttfb": 46,
+          "lcp": 128,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 12352,
+          "resourceBytes": 184463,
+          "jsBytes": 158383,
+          "imageBytes": 0,
+          "requests": 15,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/page-06c404fff5d88579.js",
+              "bytes": 2147,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/articles/beyond-ai-literacy",
+      "median": {
+        "ttfb": 10,
+        "lcp": 52,
+        "cls": 0,
+        "longTasks": 0,
+        "htmlBytes": 18111,
+        "resourceBytes": 200079,
+        "jsBytes": 170966,
+        "imageBytes": 3002,
+        "requests": 18,
+        "rscRequests": 0
+      },
+      "samples": [
+        {
+          "ttfb": 18,
+          "lcp": 72,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 18111,
+          "resourceBytes": 200079,
+          "jsBytes": 170966,
+          "imageBytes": 3002,
+          "requests": 18,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3481-7b3a58e5ed9ac2fe.js",
+              "bytes": 2437,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6626-412255a020b9508a.js",
+              "bytes": 10172,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/%5Bslug%5D/page-691a59d138ed8b03.js",
+              "bytes": 5925,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/image?url=%2Fmarketing%2Fbook-cover.png&w=128&q=75",
+              "bytes": 3002,
+              "type": "img"
+            },
+            {
+              "url": "http://127.0.0.1:3221/api/media/view",
+              "bytes": 31,
+              "type": "fetch"
+            }
+          ]
+        },
+        {
+          "ttfb": 9,
+          "lcp": 48,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 18111,
+          "resourceBytes": 200079,
+          "jsBytes": 170966,
+          "imageBytes": 3002,
+          "requests": 18,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6626-412255a020b9508a.js",
+              "bytes": 10172,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3481-7b3a58e5ed9ac2fe.js",
+              "bytes": 2437,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/%5Bslug%5D/page-691a59d138ed8b03.js",
+              "bytes": 5925,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/image?url=%2Fmarketing%2Fbook-cover.png&w=128&q=75",
+              "bytes": 3002,
+              "type": "img"
+            },
+            {
+              "url": "http://127.0.0.1:3221/api/media/view",
+              "bytes": 31,
+              "type": "fetch"
+            }
+          ]
+        },
+        {
+          "ttfb": 10,
+          "lcp": 52,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 18111,
+          "resourceBytes": 200079,
+          "jsBytes": 170966,
+          "imageBytes": 3002,
+          "requests": 18,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3481-7b3a58e5ed9ac2fe.js",
+              "bytes": 2437,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6626-412255a020b9508a.js",
+              "bytes": 10172,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/%5Bslug%5D/page-691a59d138ed8b03.js",
+              "bytes": 5925,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/image?url=%2Fmarketing%2Fbook-cover.png&w=128&q=75",
+              "bytes": 3002,
+              "type": "img"
+            },
+            {
+              "url": "http://127.0.0.1:3221/api/media/view",
+              "bytes": 31,
+              "type": "fetch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/projects",
+      "median": {
+        "ttfb": 10,
+        "lcp": 52,
+        "cls": 0,
+        "longTasks": 0,
+        "htmlBytes": 15942,
+        "resourceBytes": 184463,
+        "jsBytes": 158383,
+        "imageBytes": 0,
+        "requests": 15,
+        "rscRequests": 0
+      },
+      "samples": [
+        {
+          "ttfb": 9,
+          "lcp": 52,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 15942,
+          "resourceBytes": 184463,
+          "jsBytes": 158383,
+          "imageBytes": 0,
+          "requests": 15,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/page-06c404fff5d88579.js",
+              "bytes": 2147,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            }
+          ]
+        },
+        {
+          "ttfb": 10,
+          "lcp": 48,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 15942,
+          "resourceBytes": 184463,
+          "jsBytes": 158383,
+          "imageBytes": 0,
+          "requests": 15,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/page-06c404fff5d88579.js",
+              "bytes": 2147,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            }
+          ]
+        },
+        {
+          "ttfb": 32,
+          "lcp": 88,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 15942,
+          "resourceBytes": 184463,
+          "jsBytes": 158383,
+          "imageBytes": 0,
+          "requests": 15,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/%5Bsection%5D/page-06c404fff5d88579.js",
+              "bytes": 2147,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "median": {
+        "ttfb": 7,
+        "lcp": 52,
+        "cls": 0,
+        "longTasks": 0,
+        "htmlBytes": 15707,
+        "resourceBytes": 185762,
+        "jsBytes": 159000,
+        "imageBytes": 0,
+        "requests": 16,
+        "rscRequests": 0
+      },
+      "samples": [
+        {
+          "ttfb": 8,
+          "lcp": 56,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 15707,
+          "resourceBytes": 185762,
+          "jsBytes": 159000,
+          "imageBytes": 0,
+          "requests": 16,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/0bef6e6271b7d00b.css",
+              "bytes": 682,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/about/page-c953e92701bda28d.js",
+              "bytes": 2764,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            }
+          ]
+        },
+        {
+          "ttfb": 5,
+          "lcp": 40,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 15707,
+          "resourceBytes": 185762,
+          "jsBytes": 159000,
+          "imageBytes": 0,
+          "requests": 16,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/0bef6e6271b7d00b.css",
+              "bytes": 682,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/about/page-c953e92701bda28d.js",
+              "bytes": 2764,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            }
+          ]
+        },
+        {
+          "ttfb": 7,
+          "lcp": 52,
+          "cls": 0,
+          "longTasks": 0,
+          "htmlBytes": 15707,
+          "resourceBytes": 185762,
+          "jsBytes": 159000,
+          "imageBytes": 0,
+          "requests": 16,
+          "rscRequests": 0,
+          "overflow": false,
+          "resources": [
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/aa4759a8225a3b06.css",
+              "bytes": 18458,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/0bef6e6271b7d00b.css",
+              "bytes": 682,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/css/f841a2b1ee89198c.css",
+              "bytes": 5919,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/webpack-0c6a3d8ae4be7691.js",
+              "bytes": 1703,
+              "type": "link"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/4bd1b696-e199e788e58acf79.js",
+              "bytes": 64058,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/main-app-b1c323bff54ef24b.js",
+              "bytes": 470,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/3794-5f961eeeccc20c84.js",
+              "bytes": 67231,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8500-107859ed31978aa3.js",
+              "bytes": 3247,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/global-error-188f736db4372838.js",
+              "bytes": 788,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/8437-f247c3c76d03ac75.js",
+              "bytes": 5514,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/about/page-c953e92701bda28d.js",
+              "bytes": 2764,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/9868-03a9896900818614.js",
+              "bytes": 2625,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/6143-6cc750cfc8ea62af.js",
+              "bytes": 4992,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/error-ff8374fb76383204.js",
+              "bytes": 559,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/layout-9e3cfeca64ad6e1e.js",
+              "bytes": 2948,
+              "type": "script"
+            },
+            {
+              "url": "http://127.0.0.1:3221/_next/static/chunks/app/page-1f7a3df6b3fd5894.js",
+              "bytes": 3804,
+              "type": "script"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

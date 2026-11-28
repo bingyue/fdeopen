@@ -16,9 +16,13 @@ test('publication, free ecosystem and mock membership work on desktop and mobile
   await expect(page).toHaveURL(/\/book$/);
   await expect(page.locator('.book-toc details')).toHaveCount(12);
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', baseURL + '/book');
-  expect(await page.locator('script[type="application/ld+json"]').first().textContent()).toContain(
-    '9787302729556',
-  );
+  const schemas = (
+    await page.locator('script[type="application/ld+json"]').allTextContents()
+  ).flatMap((text) => {
+    const data = JSON.parse(text);
+    return data['@graph'] || [data];
+  });
+  expect(schemas.find((schema) => schema['@type'] === 'Book')?.isbn).toBe('9787302729556');
   await expect(page.locator('#buy a').first()).toHaveAttribute(
     'href',
     'https://item.jd.com/10239039021503.html',
@@ -29,7 +33,7 @@ test('publication, free ecosystem and mock membership work on desktop and mobile
   await expect(page.locator('.membership-purchase-card')).toContainText('方案预览');
   await expect(page.locator('.membership-purchase-card button')).toBeDisabled();
   expect(
-    await page.locator('script[type="application/ld+json"]').first().textContent(),
+    (await page.locator('script[type="application/ld+json"]').allTextContents()).join(''),
   ).not.toContain('Offer');
   await expect(page.getByText('399')).toHaveCount(0);
   await expect(page.locator('.purchase-qr')).toHaveCount(0);

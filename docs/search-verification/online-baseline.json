@@ -1,0 +1,608 @@
+[
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/about",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/about",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "关于FDE前线 · FDE前线",
+    "h1": [
+      "洞察变革，记录实践",
+      "。"
+    ],
+    "canonical": [
+      "https://fdeopen.com/about"
+    ],
+    "meta": {
+      "description": "了解FDE前线与创始人邴越：AI技术专家、企业FDE转型顾问，关注企业AI转型与智能体产业。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/book",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/book",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线部署工程师｜邴越著｜清华大学出版社",
+    "h1": [
+      "FDE前线部署工程师",
+      "企业AI转型与智能体工程化交付"
+    ],
+    "canonical": [
+      "https://fdeopen.com/book"
+    ],
+    "meta": {
+      "description": "了解《FDE前线部署工程师：企业AI转型与智能体工程化交付》的图书介绍、章节目录、作者、正版购买渠道及Awesome-FDE配套开源资源。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://www.tup.com.cn/booksCenter/book_11842501.html",
+      "https://fdechina.ai/",
+      "https://fdechina.ai/",
+      "https://www.tup.com.cn/booksCenter/bookcatalog?id=11842501"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/knowledge",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/knowledge",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [],
+    "canonical": [],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "noindex"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/cases",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/cases",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "企业案例 · FDE前线",
+    "h1": [
+      "企业案例",
+      "。"
+    ],
+    "canonical": [
+      "https://fdeopen.com/cases"
+    ],
+    "meta": {
+      "description": "深入真实业务场景，记录企业 AI 转型的方法、挑战与价值。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/robots.txt",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/robots.txt",
+    "contentType": "text/plain",
+    "xRobots": null,
+    "bytes": 212
+  },
+  {
+    "url": "https://fdeopen.com/sitemap.xml",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/sitemap.xml",
+    "contentType": "application/xml",
+    "xRobots": null,
+    "bytes": 16697
+  },
+  {
+    "url": "https://fdeopen.com/llms.txt",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/llms.txt",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "bytes": 23173
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "Googlebot",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "bingbot",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "Baiduspider",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "OAI-SearchBot",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "ChatGPT-User",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "PerplexityBot",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "Claude-SearchBot",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/",
+    "ua": "Claude-User",
+    "status": 200,
+    "finalUrl": "https://fdeopen.com/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线 · 企业AI转型与智能体产业媒体",
+    "h1": [
+      "为什么全员普及AI，依然无法实现组织AI提效？"
+    ],
+    "canonical": [
+      "https://fdeopen.com"
+    ],
+    "meta": {
+      "description": "洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。",
+      "robots": "index, follow"
+    },
+    "ecosystemLinks": [
+      "https://fdechina.ai/",
+      "https://fdechina.ai/"
+    ]
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/about",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/about",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "关于我们｜FDE中国社区｜发起人邴越",
+    "h1": [
+      "连接企业AI转型",
+      "与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai/about"
+    ],
+    "meta": {
+      "description": "了解FDE中国社区的使命、发起人邴越、专业图书、开源项目、企业AI转型实践与社区生态。连接企业AI转型与真实落地。"
+    },
+    "ecosystemLinks": [
+      "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+      "https://fdeopen.com"
+    ]
+  },
+  {
+    "url": "https://fdechina.ai/book",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/book",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "FDE前线部署工程师｜FDE图书｜FDE中国社区",
+    "h1": [
+      "FDE",
+      "前线部署工程师"
+    ],
+    "canonical": [
+      "https://fdechina.ai/book"
+    ],
+    "meta": {
+      "description": "一本书，打通企业AI交付全流程。邴越著，清华大学出版社出版。阅读12章完整目录，获取配套开源资料、正版购买渠道与读者交流入口。"
+    },
+    "ecosystemLinks": [
+      "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+      "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+      "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+      "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html"
+    ]
+  },
+  {
+    "url": "https://fdechina.ai/knowledge",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/knowledge",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "AI 落地知识库｜FDE中国社区",
+    "h1": [
+      "AI 落地知识库"
+    ],
+    "canonical": [
+      "https://fdechina.ai/knowledge"
+    ],
+    "meta": {
+      "description": "覆盖 AI 转型、FDE 方法论、RAG、Agent、知识管理等主题的一线实践与洞察文章。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/cases",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/cases",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "企业 AI 案例库｜FDE中国社区",
+    "h1": [
+      "企业 AI 案例库"
+    ],
+    "canonical": [
+      "https://fdechina.ai/cases"
+    ],
+    "meta": {
+      "description": "按行业浏览企业 AI 落地案例，涵盖试点交付与行业实践，明确业务场景、工具边界与落地路径。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/robots.txt",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/robots.txt",
+    "contentType": "text/plain",
+    "xRobots": null,
+    "bytes": 176
+  },
+  {
+    "url": "https://fdechina.ai/sitemap.xml",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/sitemap.xml",
+    "contentType": "application/xml",
+    "xRobots": null,
+    "bytes": 50309
+  },
+  {
+    "url": "https://fdechina.ai/llms.txt",
+    "ua": "Mozilla/5.0 SEO-verification",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "Googlebot",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "bingbot",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "Baiduspider",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "OAI-SearchBot",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "ChatGPT-User",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "PerplexityBot",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "Claude-SearchBot",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  },
+  {
+    "url": "https://fdechina.ai/",
+    "ua": "Claude-User",
+    "status": 200,
+    "finalUrl": "https://fdechina.ai/",
+    "contentType": "text/html; charset=utf-8",
+    "xRobots": null,
+    "title": "连接企业AI转型与真实落地",
+    "h1": [
+      "连接企业AI转型与真实落地"
+    ],
+    "canonical": [
+      "https://fdechina.ai"
+    ],
+    "meta": {
+      "description": "FDE中国社区：连接企业AI转型与真实落地，汇聚企业AI案例、落地方法、实战培训、Skills 与项目机会。"
+    },
+    "ecosystemLinks": []
+  }
+]

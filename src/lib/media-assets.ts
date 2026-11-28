@@ -1,5 +1,6 @@
 import { randomUUID } from 'node:crypto';
-import { mkdir, writeFile, unlink, readFile } from 'node:fs/promises';
+import { mkdir, writeFile, unlink, open } from 'node:fs/promises';
+import { Readable } from 'node:stream';
 import path from 'node:path';
 import { db } from './db';
 import { AppError } from './validation';
@@ -115,18 +116,29 @@ export async function assetResponse(id: string, user: User | null) {
   if (!allowed) throw new AppError('此附件需要授权', 403);
   if (!/^[a-f0-9-]{36}\.(png|jpg|webp|pdf)$/.test(asset.storage_key))
     throw new AppError('附件无效', 404);
-  let bytes: Buffer;
+  let file: Awaited<ReturnType<typeof open>> | undefined;
+  let size: number;
   try {
-    bytes = await readFile(
+    file = await open(
       path.join(/* turbopackIgnore: true */ uploadDirectory(), asset.storage_key),
+      'r',
     );
+    const stat = await file.stat();
+    if (!stat.isFile()) throw new Error('Not a regular file');
+    size = stat.size;
   } catch {
+    await file?.close().catch(() => {});
     throw new AppError('附件暂不可用，请联系编辑', 404);
   }
-  return new Response(new Uint8Array(bytes), {
+  // Backpressure bounds buffering; cancellation/end/error closes the file handle.
+  const stream = file.createReadStream({ highWaterMark: 64 * 1024, autoClose: true });
+  const body = Readable.toWeb(stream, {
+    strategy: { highWaterMark: 64 * 1024, size: (chunk: Uint8Array) => chunk.byteLength },
+  }) as ReadableStream<Uint8Array>;
+  return new Response(body, {
     headers: {
       'Content-Type': asset.mime,
-      'Content-Length': String(bytes.length),
+      'Content-Length': String(size),
       'X-Content-Type-Options': 'nosniff',
       'Cache-Control': 'private, no-store',
       'Content-Security-Policy': "default-src 'none'; sandbox",

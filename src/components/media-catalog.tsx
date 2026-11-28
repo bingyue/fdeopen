@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { mediaList, mediaTaxonomy, caseFilters } from '@/lib/media-service';
 import { type Channel } from '@/lib/media-model';
 import { queryText, positiveInteger, type SearchParams } from '@/lib/pagination';

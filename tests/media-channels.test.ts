@@ -125,10 +125,10 @@ it('merges existing articles and retires people/events with their dependent reco
       'media_inquiries_kind_check',
     );
     expect(Object.keys(channels)).toEqual(['insights', 'cases', 'research']);
-    // Exercise the real production sitemap (demo mode deliberately returns an empty one).
+    // Exercise publication filtering independently of the environment's indexing opt-out.
     await database.query("UPDATE media_posts SET authenticity='editorial'");
     vi.spyOn(databaseModule, 'db').mockResolvedValue(database);
-    vi.spyOn(config, 'isDemo').mockReturnValue(false);
+    vi.spyOn(config, 'isSearchIndexable').mockReturnValue(true);
     const urls = (await sitemap()).map((entry) => new URL(entry.url).pathname);
     expect(urls).toEqual(
       expect.arrayContaining([

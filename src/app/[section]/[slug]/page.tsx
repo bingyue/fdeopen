@@ -220,7 +220,7 @@ export default async function Detail({
                     <span key={d}>{d}</span>
                   ))}
                 </div>
-                <h3>使用示例</h3>
+                <h3>使用指南</h3>
                 <blockquote>{m.example || '查看原始资源了解使用方式。'}</blockquote>
               </>
             )}
@@ -234,7 +234,7 @@ export default async function Detail({
             {r.kind === 'demo' && (
               <>
                 <div className="sample-io">
-                  <span>示例输入</span>
+                  <span>输入样本</span>
                   <p>{m.input}</p>
                   <span>说明性输出 · 非实时模型结果</span>
                   <p>{m.output}</p>
@@ -415,7 +415,7 @@ export default async function Detail({
               {r.provenance === 'external'
                 ? '由社区收录的外部项目，归原作者所有。收录不代表官方合作或背书。'
                 : r.kind === 'scenario'
-                  ? '编辑整理的方案示例，需根据你的业务环境验证。'
+                  ? '编辑整理的参考方案，需根据你的业务环境验证。'
                   : '由社区整理的开放实践内容。'}
             </p>
             {r.license && <p>许可：{r.license}</p>}

@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { AwesomeFDECard } from './marketing/promos';
 import { awesome, placements } from '@/lib/marketing/config';
 import { Search, SlidersHorizontal, ArrowRight, Plus } from 'lucide-react';
@@ -12,7 +12,7 @@ const descriptions: Record<Kind, string> = {
   project: '发现值得复用的开源项目，从原作者的实践开始你的下一次构建。',
   skill: '让专业经验成为可复用的技能，连接 Agent、工具与真实工作。',
   scenario: '以业务问题为起点，找到可验证的 AI 方案、项目与 Skills。',
-  demo: '在原项目中探索应用体验，阅读示例输入输出与部署路径。',
+  demo: '在原项目中探索应用体验，阅读输入样本输出与部署路径。',
   task: '从一份文档、一个测试、一次复现开始，留下可确认的开源贡献。',
   article: '开放阅读，持续迭代。从工程方法到可交付的行业实践。',
 };
@@ -65,7 +65,7 @@ export async function CatalogPage({
       {kind === 'scenario' && (
         <div className="notice">
           <strong>场景是方案的起点。</strong>{' '}
-          当前收录为编辑整理的方案示例，业务价值需通过企业试点验证。
+          当前收录为编辑整理的参考方案，业务价值需通过企业试点验证。
           <Link href="/submit?type=requirement">
             私密提交企业需求 <ArrowRight size={14} />
           </Link>
@@ -73,7 +73,7 @@ export async function CatalogPage({
       )}
       {kind === 'demo' && (
         <div className="notice">
-          体验入口来自项目原站，部分服务可能需要独立账号。示例输出用于解释工作方式；本站不执行第三方仓库代码。
+          体验入口来自项目原站，部分服务可能需要独立账号。输出说明用于解释工作方式；本站不执行第三方仓库代码。
         </div>
       )}
       {kind === 'task' && (

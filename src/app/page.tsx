@@ -1,9 +1,10 @@
 import Link from 'next/link';
+import { brand } from '@/lib/brand';
 import { BookFeatureBanner, CommunityPromoCard } from '@/components/marketing/promos';
 import { placements } from '@/lib/marketing/config';
 import { StartPaths } from '@/components/start-paths';
 import { ArrowRight, ArrowUpRight, Radio } from 'lucide-react';
-import { mediaList, mediaTaxonomy } from '@/lib/media-service';
+import { mediaPreview, mediaTopics } from '@/lib/media-service';
 import { postPath } from '@/lib/media-model';
 import {
   EditorialCover,
@@ -13,25 +14,25 @@ import {
   MediaEmpty,
 } from '@/components/media';
 export const metadata = {
-  title: 'FDE前线 · 企业AI转型与智能体产业媒体',
-  description:
-    '洞察AI产业变革，记录企业转型实践。关注企业AI转型、智能体产业、FDE工程交付与组织变革。',
+  title: { absolute: brand.title },
+  description: brand.description,
   alternates: { canonical: '/' },
 };
 export default async function Home() {
-  const [home, latest, breaking, cases, research, popular, taxonomy] = await Promise.all([
-    mediaList({ home: true, limit: 5 }),
-    mediaList({ limit: 6 }),
-    mediaList({ breaking: true, limit: 3 }),
-    mediaList({ channel: 'cases', limit: 3 }),
-    mediaList({ channel: 'research', limit: 3 }),
-    mediaList({ popular: true, limit: 4 }),
-    mediaTaxonomy(),
+  const [home, latest, breaking, cases, research, popular, topics] = await Promise.all([
+    mediaPreview({ home: true, limit: 5 }),
+    mediaPreview({ limit: 6 }),
+    mediaPreview({ breaking: true, limit: 3 }),
+    mediaPreview({ channel: 'cases', limit: 3 }),
+    mediaPreview({ channel: 'research', limit: 3 }),
+    mediaPreview({ popular: true, limit: 4 }),
+    mediaTopics(),
   ]);
   const lead = home.rows[0] || latest.rows[0],
     picks = home.rows.length > 1 ? home.rows.slice(1) : latest.rows.slice(1, 5);
   return (
     <div className="media-home media-container">
+      <h1 className="sr-only">{brand.title}</h1>
       <BookFeatureBanner />
       <StartPaths />
       <div className="newswire">
@@ -43,7 +44,6 @@ export default async function Home() {
           {breaking.rows.length ? (
             breaking.rows.map((p) => (
               <Link key={p.id} href={postPath(p)}>
-                {p.authenticity === 'example' && <small>示例</small>}
                 {p.title}
                 <ArrowUpRight size={13} />
               </Link>
@@ -74,11 +74,11 @@ export default async function Home() {
             </Link>
             <div className="lead-content">
               <span className="media-eyebrow">COVER STORY / 封面深度</span>
-              <h1>
+              <h2 className="lead-heading">
                 <Link href={postPath(lead)} prefetch={false}>
                   {lead.title}
                 </Link>
-              </h1>
+              </h2>
               <p>{lead.summary}</p>
               <PostMeta post={lead} />
             </div>
@@ -137,9 +137,7 @@ export default async function Home() {
                 <b>{String(i + 1).padStart(2, '0')}</b>
                 <div>
                   <Link href={postPath(p)}>{p.title}</Link>
-                  <small>
-                    {p.views || 0} 次已记录访问{p.authenticity === 'example' ? ' · 示例' : ''}
-                  </small>
+                  <small>{p.views || 0} 次已记录访问</small>
                 </div>
               </div>
             ))}
@@ -149,7 +147,7 @@ export default async function Home() {
               <span>持续追踪</span>
               <small>TOPICS</small>
             </div>
-            {taxonomy.topics.map((t) => (
+            {topics.map((t) => (
               <Link className="topic-teaser" href={`/topics/${t.slug}`} key={t.slug}>
                 <span>专题 / SPECIAL REPORT</span>
                 <h3>{t.title}</h3>

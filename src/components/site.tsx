@@ -1,5 +1,5 @@
 import { GroupChat } from './group-chat';
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { EcosystemLinks } from './marketing/promos';
 import { TrackedLink } from './marketing/tracking';
 import { book, membership, placements } from '@/lib/marketing/config';
@@ -98,6 +98,7 @@ export function Footer() {
           </div>
           <div>
             <strong>内容与研究</strong>
+            <Link href="/knowledge">FDE知识百科</Link>
             <Link href="/insights">前线观察</Link>
             <Link href="/cases">企业案例</Link>
             <Link href="/research">产业研究</Link>
@@ -112,6 +113,7 @@ export function Footer() {
           <div>
             <strong>关于 FDE前线</strong>
             <Link href="/about">关于我们</Link>
+            <Link href="/follow">关注公众号</Link>
             <Link href="/contribute">投稿 / 合作 / 联系</Link>
             <Link href="/terms">用户协议</Link>
             <Link href="/privacy">隐私政策</Link>
@@ -235,7 +237,7 @@ export function ResourceCard({ r }: { r: ResourceSummary }) {
           <>
             <span>{r.metadata.difficulty || '待评估'} · 实践方案</span>
             <span>
-              方案示例 <ArrowRight size={13} />
+              参考方案 <ArrowRight size={13} />
             </span>
           </>
         ) : r.kind === 'task' ? (

@@ -1,0 +1,4 @@
+import './knowledge.css';
+export default function KnowledgeLayout({ children }: { children: React.ReactNode }) {
+  return <div className="media-container media-page knowledge-page">{children}</div>;
+}

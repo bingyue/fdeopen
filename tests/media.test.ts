@@ -208,15 +208,32 @@ describe('media private forms and uploads', () => {
     await expect(saveAsset(admin, png, 'x.jpg', 'image/jpeg')).rejects.toThrow('不一致');
     const asset = await saveAsset(admin, png, '../../x.png', 'image/png');
     await expect(assetResponse(asset.id, null)).rejects.toThrow('授权');
-    expect((await assetResponse(asset.id, admin)).headers.get('content-type')).toBe('image/png');
+    const ownerResponse = await assetResponse(asset.id, admin);
+    expect(ownerResponse.headers.get('content-type')).toBe('image/png');
+    expect(Buffer.from(await ownerResponse.arrayBuffer())).toEqual(png);
     const post = await savePost(admin, {
       ...input('public-cover'),
       status: 'published',
       cover_id: asset.id,
       cover_alt: '测试图片',
     });
-    expect((await assetResponse(asset.id, null)).status).toBe(200);
+    const publicResponse = await assetResponse(asset.id, null);
+    expect(publicResponse.status).toBe(200);
+    expect(publicResponse.headers.get('cache-control')).toBe('private, no-store');
+    expect(Number(publicResponse.headers.get('content-length'))).toBe(png.length);
+    expect(Buffer.from(await publicResponse.arrayBuffer())).toEqual(png);
     await deletePost(admin, post.id, 1);
+    await expect(assetResponse(asset.id, null)).rejects.toThrow('授权');
+  });
+  it('streams large downloads in bounded chunks and accepts early cancellation', async () => {
+    const pdf = Buffer.concat([Buffer.from('%PDF-1.7\n'), Buffer.alloc(2 * 1024 * 1024)]);
+    const asset = await saveAsset(admin, pdf, 'stream-test.pdf', 'application/pdf');
+    const response = await assetResponse(asset.id, admin);
+    const reader = response.body!.getReader();
+    const first = await reader.read();
+    expect(first.value!.byteLength).toBeLessThanOrEqual(64 * 1024);
+    expect(Number(response.headers.get('content-length'))).toBe(pdf.length);
+    await expect(reader.cancel()).resolves.toBeUndefined();
     await expect(assetResponse(asset.id, null)).rejects.toThrow('授权');
   });
 });

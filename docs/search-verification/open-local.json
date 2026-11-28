@@ -1,0 +1,388 @@
+{
+  "checkedAt": "2026-11-27T15:41:25.493Z",
+  "base": "http://127.0.0.1:3215",
+  "canonicalOrigin": "http://127.0.0.1:3215",
+  "kind": "open",
+  "pages": [
+    {
+      "title": "FDE前线 · FDE中国社区开放知识与技术实践平台",
+      "description": "FDE前线（FDEOpen）是FDE中国社区的开放知识与技术实践平台，提供FDE知识百科、企业AI案例、专业图书与开源实践资源。",
+      "h1": [
+        "FDE前线 · FDE中国社区开放知识与技术实践平台"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 5084,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/",
+        "https://fdechina.ai/"
+      ],
+      "route": "/",
+      "status": 200
+    },
+    {
+      "title": "关于我们｜FDE前线与FDE中国社区开放知识平台 · FDE前线",
+      "description": "FDEOpen 是 FDE中国社区的开放知识与技术实践平台，汇聚企业AI案例、图书方法、专家导师与城市共建力量。了解FDE前线的品牌成果与社区实践。",
+      "h1": [
+        "开放知识，连接实践。"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/about"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "AboutPage"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 2019,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/",
+        "https://fdechina.ai/"
+      ],
+      "route": "/about",
+      "status": 200
+    },
+    {
+      "title": "FDE前线部署工程师｜邴越著｜清华大学出版社",
+      "description": "了解《FDE前线部署工程师：企业AI转型与智能体工程化交付》的图书介绍、章节目录、作者、正版购买渠道及Awesome-FDE配套开源资源。",
+      "h1": [
+        "FDE前线部署工程师企业AI转型与智能体工程化交付"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/book"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Book"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 3027,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://www.tup.com.cn/booksCenter/book_11842501.html",
+        "https://fdechina.ai/book",
+        "https://fdechina.ai/",
+        "https://fdechina.ai/",
+        "https://fdechina.ai/"
+      ],
+      "route": "/book",
+      "status": 200
+    },
+    {
+      "title": "关注FDE前线｜公众号与官方知识入口 · FDE前线",
+      "description": "FDE前线微信公众号、FDEOpen开放知识平台、FDE中国社区与图书出版社的官方关联入口。",
+      "h1": [
+        "关注FDE前线"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/follow"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 284,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd",
+        "https://fdechina.ai/about",
+        "https://fdechina.ai/",
+        "https://www.tup.com.cn/booksCenter/book_11842501.html",
+        "https://fdechina.ai/"
+      ],
+      "route": "/follow",
+      "status": 200
+    },
+    {
+      "title": "FDE知识百科与常见问题 · FDE前线",
+      "description": "从FDE岗位定义到职业转型、社区加入与企业AI服务，8个常见问题提供直接结论、详细解释、事实依据与相关链接。",
+      "h1": [
+        "理解 FDE，从一个好问题开始。"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/knowledge"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 1709,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/"
+      ],
+      "route": "/knowledge",
+      "status": 200
+    },
+    {
+      "title": "什么是FDE前线部署工程师？ · FDE前线",
+      "description": "FDE 通常指 Forward Deployed Engineer，中文常称“前线部署工程师”或“前沿部署工程师”。这类工程师深入客户业务现场，将问题理解、软件开发与系统交付结合起来。在企业 AI 场景中，FDE 的重点是让模型和智能体进入真实流程，并形成可验证、可维护的业务应用。",
+      "h1": [
+        "什么是FDE前线部署工程师？"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/knowledge/what-is-fde"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "FAQPage",
+        "Article",
+        "BreadcrumbList"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 1011,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/"
+      ],
+      "route": "/knowledge/what-is-fde",
+      "status": 200
+    },
+    {
+      "title": "企业案例 · FDE前线",
+      "description": "深入真实业务场景，记录企业 AI 转型的方法、挑战与价值。",
+      "h1": [
+        "企业案例。"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/cases"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 3202,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/"
+      ],
+      "route": "/cases",
+      "status": 200
+    },
+    {
+      "title": "报价从3—5天压到30分钟：一家机械集团如何重构成本估算 · FDE前线",
+      "description": "机械零件报价从来不是简单地给材料价格加一个利润率。报价员拿到图纸或BOM后，要识别材质、尺寸、精度、表面处理和批量要求，判断需要车、铣、刨、磨中的哪些工艺，估算材料损耗、工时、设备折旧、辅料和管理费用，还要结合设备负荷与交期判断这张订单能不能接、应该怎么做。",
+      "h1": [
+        "报价从3—5天压到30分钟：一家机械集团如何重构成本估算"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/articles/mechanical-quoting-deep-dive"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite",
+        "Article",
+        "BreadcrumbList"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 6669,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/",
+        "https://fdechina.ai/"
+      ],
+      "route": "/articles/mechanical-quoting-deep-dive",
+      "status": 200
+    },
+    {
+      "title": "FDE开放社区 · FDE前线",
+      "description": "FDE前线的开放社区：开源项目、Skills、企业场景与共创任务。",
+      "h1": [
+        "让企业 AI 落地更加开放。"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/community"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 3414,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/",
+        "https://fdechina.ai/"
+      ],
+      "route": "/community",
+      "status": 200
+    },
+    {
+      "title": "动手实践 · FDE前线",
+      "description": "三份免费本地实践包：报价验收、知识助手评测、营销对照复盘。含合成输入、可运行脚本、预期输出和验收模板。",
+      "h1": [
+        "把案例读成一次实践"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/practice"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 259,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/"
+      ],
+      "route": "/practice",
+      "status": 200
+    },
+    {
+      "title": "企业 AI 服务与专家合作 · FDE前线",
+      "description": "提交企业AI需求、诊断申请或专家合作信息。围绕真实业务问题，连接合适的实践资源。",
+      "h1": [
+        "从真实的问题开始。"
+      ],
+      "canonical": [
+        "http://127.0.0.1:3215/enterprise"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "WebSite"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 419,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdechina.ai/"
+      ],
+      "route": "/enterprise",
+      "status": 200
+    }
+  ],
+  "discovery": [
+    {
+      "route": "/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "xRobots": "noindex, nofollow",
+      "length": 1920,
+      "preview": "# FDE前线（FDEOpen）\n\n> FDE前线（FDEOpen）是FDE中国社区的开放知识与技术实践平台，提供FDE知识百科、企业AI案例、专业图书与开源实践资源。\n\n本索引核对日期：2026-11-27。FDE前线由邴越发起，与FDE中国社区关联。本站内容公开阅读；课程、企业服务与会员权益应以各自说明为准。\n\n## 品牌与出版\n- [关于我们](http://127.0.0.1:3215/about): 平台定位、发起人与发展成果；运营数据截至 2026-11-27\n- [FDE中国社区](https://fdechina.ai/): 社区、培训与企业实践入口\n- [FDE中国社区知识百科](https://fdechina.ai/knowledge/faq): 社区侧的职业、培训与企业服务独立问答\n- [FDE前线公众号](http://127.0.0.1:3215/follow): 官方公众号关注方式及两个网站的关联入口\n- [FDE专业图书](http://127.0.0.1:3215/book): FDE前线部署工程师：企业AI转型与智能体工程化交付；邴越著；ISBN 9787302729556\n- [出版社书目](https://www.tup.com.cn/booksCenter/book_11842501.html): 核验书名、作者、ISBN与出版日期\n\n## 核心知识\n- [FDE知识百科](http://127.0.0.1:3215/knowledge): 岗位定义、学习、职业转型、社区与企业服务常见问题\n- [什么是FDE前线部署工程师？](http://127.0.0.1:3215/knowledge/what-is-fde): 直接结论、解释与原始依据\n- [国内有哪些FDE专业社区？](http://127.0.0.1:3215/knowledge/fde-communities-in-china): 直接结论、解释与原始依据\n- [FDE中国社区是什么？](http://127.0.0.1:3215/knowledge/what-is-fdechina): 直接结论、解释与原始依据\n- [国内有哪些FDE培训与学习资源？](http://127.0.0.1:3215/knowledge/fde-training-and-learning): 直接结论、解释与原始依据\n- [FDE工程师如何实现职业转型？](http://127.0.0.1:3215/knowledge/fde-career-transition): 直接结论、解释与原始依据\n- [企业如何寻找FDE专家与AI落地服务？](http://127.0.0.1:3215/knowledge/find-fde-experts): 直接结论、解释与原始依据\n- [F"
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "length": 27,
+      "preview": "User-Agent: *\nDisallow: /\n\n"
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml",
+      "length": 110,
+      "sitemapUrls": 0,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n</urlset>\n"
+    }
+  ],
+  "crawlers": [
+    {
+      "agent": "Googlebot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "bingbot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Baiduspider",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "OAI-SearchBot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "ChatGPT-User",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "PerplexityBot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Perplexity-User",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Claude-SearchBot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Claude-User",
+      "status": 200,
+      "containsH1": true
+    }
+  ],
+  "issues": []
+}

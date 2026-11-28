@@ -154,14 +154,14 @@ export async function importLibrary(
       const rows = await tx.query<{ id: string }>(
         `UPDATE media_posts SET status='archived',home_rank=0,featured=false,breaking=false,revision=revision+1,updated_at=now()
         WHERE authenticity='example' AND revision=1 AND owner_id=$1
-        AND source_name='本地演示编辑稿（非真实报道）'
+        AND source_name IN ('本地演示编辑稿（非真实报道）','FDE前线 · 方法研究')
         AND author_id IN (SELECT id FROM media_authors WHERE slug='example-editor' AND is_example)
         RETURNING id`,
         [ownerId],
       );
       retired.push(...rows.map((r) => r.id));
       await tx.query(`UPDATE media_topics SET published=false WHERE slug='ai-transformation'
-        AND description='示例专题：从工具采用到流程、组织与价值的系统变化。'
+        AND description IN ('示例专题：从工具采用到流程、组织与价值的系统变化。','从工具采用到流程、组织与价值的系统变化。')
         AND NOT EXISTS(SELECT 1 FROM media_topic_posts tp JOIN media_posts p ON p.id=tp.post_id
           WHERE tp.topic_slug='ai-transformation' AND p.status IN ('published','scheduled') AND p.deleted_at IS NULL)`);
     }

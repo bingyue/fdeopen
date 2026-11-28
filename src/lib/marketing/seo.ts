@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { brand } from '@/lib/brand';
 import { siteUrl } from '@/lib/config';
 import { book, founder, membership, purchaseReady } from './config';
 export function marketingMetadata(kind: 'book' | 'membership'): Metadata {
@@ -25,7 +26,7 @@ export function bookStructuredData() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Book',
-    '@id': siteUrl() + '/book#book',
+    '@id': 'urn:isbn:' + book.isbn,
     name: book.title + '：' + book.subtitle,
     isbn: book.isbn,
     inLanguage: 'zh-CN',
@@ -37,12 +38,16 @@ export function bookStructuredData() {
     publisher: { '@type': 'Organization', name: book.publisher },
     author: {
       '@type': 'Person',
-      '@id': siteUrl() + '/about#founder',
+      '@id': brand.communityUrl + '/about#founder',
       name: founder.name,
       image: siteUrl() + founder.portrait,
       description: founder.biography,
     },
     sameAs: book.officialUrl,
+    subjectOf: [
+      { '@type': 'WebPage', url: siteUrl() + '/book' },
+      { '@type': 'WebPage', url: brand.communityUrl + '/book' },
+    ],
   };
 }
 export function membershipStructuredData() {

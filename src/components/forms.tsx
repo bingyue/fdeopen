@@ -52,10 +52,10 @@ export function LoginForm({
             </label>
           )}
           <Button disabled={busy} onClick={() => login('member')}>
-            以示例开发者体验 <ArrowRight size={17} />
+            以体验开发者体验 <ArrowRight size={17} />
           </Button>
           <Button variant="secondary" disabled={busy} onClick={() => login('admin')}>
-            以示例管理员体验
+            以体验管理员体验
           </Button>
           <p className="login-note">
             本地演示身份，不会连接你的 GitHub 账号。

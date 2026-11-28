@@ -13,8 +13,7 @@ export const book = {
   tagline: '从业务发现到生产交付，系统掌握企业AI的FDE实战方法。',
   introduction:
     '本书系统覆盖FDE能力模型、业务调研、场景抽象、企业本体建模、PoC验证、RAG知识工程、Agent工程化、评测治理与生产交付，并结合制造业、电商营销与跨境出海等行业实践，帮助读者建立从AI技术学习到企业价值交付的完整能力体系。',
-  salesMilestone: '正式出版 · 销量已突破 2,000 册',
-  salesNote: '作者提供，截至 2026 年 11 月 19 日',
+  salesMilestone: '正式出版 · 销量已突破 5,000 册',
   officialUrl: 'https://www.tup.com.cn/booksCenter/book_11842501.html',
   tocUrl: 'https://www.tup.com.cn/booksCenter/bookcatalog?id=11842501',
   purchaseLinks: [

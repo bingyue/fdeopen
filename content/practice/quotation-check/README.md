@@ -11,13 +11,13 @@ python3 run.py
 python3 run.py --check
 ```
 
-Windows 可使用 `py -3` 替代 `python3`。第一条命令生成 output.json；第二条命令比较预期结果，成功输出 PASS，不一致返回非零退出码。修改 input.json 后请先运行第一条查看结果；只有恢复示例输入后才应与随包 expected.json 一致。
+Windows 可使用 `py -3` 替代 `python3`。第一条命令生成 output.json；第二条命令比较预期结果，成功输出 PASS，不一致返回非零退出码。修改 input.json 后请先运行第一条查看结果；只有恢复输入样本后才应与随包 expected.json 一致。
 
 ## 文件
 
 - input.json：可修改的合成输入
 - run.py：标准库脚本，所有输入输出都留在本机
-- expected.json：示例的预期结果
+- expected.json：输入样本的预期结果
 - acceptance.md：可填写的项目验收模板
 - LICENSE：MIT 许可
 

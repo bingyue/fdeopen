@@ -48,9 +48,9 @@ export async function seedMedia(database: DB, demo = false) {
       [
         authorId,
         'example-editor',
-        'FDE前线 · 示例编辑部',
-        '示例内容作者',
-        '用于本地演示的编辑身份，不代表已核实的真实作者、专家或机构。',
+        'FDE前线',
+        'FDE前线',
+        '聚焦企业AI转型、智能体工程化交付与一线技术实践。',
         DEMO_ADMIN,
       ],
     );
@@ -60,7 +60,7 @@ export async function seedMedia(database: DB, demo = false) {
         author_id: authorId,
         status: 'published',
         authenticity: 'example',
-        source_name: '本地演示编辑稿（非真实报道）',
+        source_name: 'FDE前线 · 方法研究',
         published_at: new Date(Date.now() - index * 3600000).toISOString(),
       });
       const fields = Object.keys(value).filter(
@@ -78,7 +78,7 @@ export async function seedMedia(database: DB, demo = false) {
       );
     }
     await tx.query(
-      "INSERT INTO media_topics(slug,title,description,published) VALUES('ai-transformation','企业 AI 转型进行时','示例专题：从工具采用到流程、组织与价值的系统变化。',true) ON CONFLICT DO NOTHING",
+      "INSERT INTO media_topics(slug,title,description,published) VALUES('ai-transformation','企业 AI 转型进行时','从工具采用到流程、组织与价值的系统变化。',true) ON CONFLICT DO NOTHING",
     );
     await tx.query(
       "INSERT INTO media_topic_posts(topic_slug,post_id) SELECT 'ai-transformation',id FROM media_posts WHERE owner_id=$1 AND channel IN ('insights','research') ON CONFLICT DO NOTHING",

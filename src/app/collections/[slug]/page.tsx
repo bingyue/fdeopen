@@ -16,7 +16,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       {slug === 'hundred-builds' && (
         <div className="notice">
           100
-          是长期共建目标，并非当前项目成果数量。优先贡献可复现的部署记录、合成评测、行业示例与原仓库
+          是长期共建目标，并非当前项目成果数量。优先贡献可复现的部署记录、合成评测、行业参考与原仓库
           PR；不公开客户私密数据。
         </div>
       )}

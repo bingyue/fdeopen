@@ -71,16 +71,17 @@ test('unifies resource navigation with accessible desktop and mobile disclosures
   await page.keyboard.press('Enter');
   await expect(panel).toBeVisible();
   await page.keyboard.press('Tab');
-  await expect(panel.getByRole('link', { name: '新手指南', exact: true })).toBeFocused();
+  await expect(panel.getByRole('link', { name: '知识百科', exact: true })).toBeFocused();
   await page.keyboard.press('Escape');
   await expect(panel).toBeHidden();
   await expect(trigger).toBeFocused();
   await trigger.click();
   const a11y = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
   expect(a11y.violations).toEqual([]);
-  await page.locator('main h1').click();
+  await page.getByRole('link', { name: 'FDE前线 首页' }).first().click();
   await expect(panel).toBeHidden();
   const destinations = [
+    ['知识百科', '/knowledge'],
     ['新手指南', '/start'],
     ['开源项目', '/projects'],
     ['Skills', '/skills'],

@@ -30,7 +30,7 @@ export const statusNames = {
   archived: '已归档',
 };
 export const authenticityNames = {
-  example: '示例内容',
+  example: '方法参考',
   editorial: '编辑观点',
   sourced: '来源整理',
   verified: '已核实',
@@ -112,7 +112,7 @@ export const postSchema = z
       )
         issue('发布前请填写作者、栏目、发布时间、摘要（至少20字）与完整正文（至少80字）');
       if (v.cover_id && !v.cover_alt) issue('封面需要图片说明（Alt）');
-      if (v.authenticity !== 'example' && !v.source_name) issue('非示例内容必须说明来源');
+      if (v.authenticity !== 'example' && !v.source_name) issue('此类内容发布时必须说明来源');
       if (
         ['sourced', 'verified', 'anonymous'].includes(v.authenticity) &&
         v.verification_note.length < 20
@@ -124,7 +124,7 @@ export const postSchema = z
       )
         issue('案例发布需要企业名称（可匿名）、行业和应用场景');
       if (v.channel === 'cases' && v.authenticity === 'editorial')
-        issue('企业案例请选择示例、已核实或匿名状态');
+        issue('企业案例请选择方法参考、公开资料、已核实或匿名状态');
     }
     if (v.channel !== 'research' && (v.report_id || v.download_access !== 'none'))
       issue('报告仅可关联产业研究内容');

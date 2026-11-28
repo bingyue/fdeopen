@@ -1,15 +1,27 @@
 import type { MetadataRoute } from 'next';
-import { siteUrl, isDemo } from '@/lib/config';
+import { siteUrl, isSearchIndexable } from '@/lib/config';
 export const dynamic = 'force-dynamic';
 export default function robots(): MetadataRoute.Robots {
+  const indexable = isSearchIndexable();
   return {
     rules: {
       userAgent: '*',
-      allow: isDemo() ? undefined : '/',
-      disallow: isDemo()
+      allow: indexable ? ['/', '/api/media/assets/'] : undefined,
+      disallow: !indexable
         ? '/'
-        : ['/admin', '/dashboard', '/api/', '/login', '/auth/', '/submit', '/search', '/unsubscribe'],
+        : [
+            '/admin',
+            '/dashboard',
+            '/api/',
+            '/login',
+            '/auth/',
+            '/submit',
+            '/search',
+            '/unsubscribe',
+            '/recover',
+            '/welcome',
+          ],
     },
-    sitemap: isDemo() ? undefined : siteUrl() + '/sitemap.xml',
+    sitemap: indexable ? siteUrl() + '/sitemap.xml' : undefined,
   };
 }

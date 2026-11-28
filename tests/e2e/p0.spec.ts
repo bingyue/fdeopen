@@ -29,7 +29,7 @@ test('start paths, downloadable practice, retained login destination, media save
   await page.getByRole('button', { name: '收藏 · 稍后阅读' }).click();
   await expect(page).toHaveURL(/login\?next=/);
   await page.getByLabel('演示访问口令').fill('fdeopen-e2e-only-secret');
-  await page.getByRole('button', { name: '以示例开发者体验' }).click();
+  await page.getByRole('button', { name: '以体验开发者体验' }).click();
   await expect(page).toHaveURL(new RegExp(href! + '$'));
   await page.getByRole('button', { name: '收藏 · 稍后阅读' }).click();
   await expect(page.getByRole('button', { name: '已加入稍后阅读' })).toHaveAttribute(

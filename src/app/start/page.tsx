@@ -10,6 +10,9 @@ export default function Start() {
     <div className="container page-space start-guide">
       <h1>找到适合你的第一步</h1>
       <StartPaths />
+      <p className="media-links">
+        <Link href="/knowledge">先了解 FDE：知识百科与常见问题 →</Link>
+      </p>
       <section id="enterprise" className="item-panel">
         <span className="media-eyebrow">企业找方案</span>
         <h2>先把一个业务问题说清楚</h2>
@@ -33,7 +36,7 @@ export default function Start() {
         <h2>先交付一份别人能复现的结果</h2>
         <ol>
           <li>
-            <Link href="/practice">选择一个无需密钥的本地实践包</Link>，下载并运行示例。
+            <Link href="/practice">选择一个无需密钥的本地实践包</Link>，下载并运行练习。
           </li>
           <li>
             <Link href="/projects">查看开源项目</Link>与<Link href="/skills">可复用 Skills</Link>
@@ -44,7 +47,7 @@ export default function Start() {
             ，提交环境说明、运行步骤、失败记录与结果。
           </li>
         </ol>
-        <p>第一份产出：README、示例输入、验收结果和已知限制。不要提交访问密钥或客户原始数据。</p>
+        <p>第一份产出：README、输入样本、验收结果和已知限制。不要提交访问密钥或客户原始数据。</p>
       </section>
       <section id="learner" className="item-panel">
         <span className="media-eyebrow">新人学 FDE</span>

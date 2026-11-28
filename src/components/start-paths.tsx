@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { Compass, Code2, BookOpen } from 'lucide-react';
 export function StartPaths() {
   return (

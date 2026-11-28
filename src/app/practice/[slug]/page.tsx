@@ -25,7 +25,7 @@ export default async function Pack({ params }: { params: Promise<{ slug: string 
       </a>
       <section className="item-panel">
         <h2>输入与预期输出</h2>
-        <h3>示例输入</h3>
+        <h3>输入样本</h3>
         <p>{pack.input}</p>
         <h3>预期结果</h3>
         <p>{pack.output}</p>

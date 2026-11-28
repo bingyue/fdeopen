@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { GroupChat } from './group-chat';
 import { LoginLink } from './login-link';
 import { usePathname } from 'next/navigation';
@@ -16,6 +16,7 @@ const nav = [
   ['关于我们', '/about'],
 ];
 const ecosystemLinks = [
+  ['知识百科', '/knowledge', 'FDE 定义、学习成长与社区常见问题'],
   ['新手指南', '/start', '找到适合你的学习与实践路径'],
   ['开源项目', '/projects', '发现可复用的 AI 开源方案'],
   ['Skills', '/skills', '探索技能、模板与工作流'],

@@ -5,7 +5,7 @@ async function login(page: Page, role: 'member' | 'admin' = 'member') {
   await page.goto('/login');
   await page.getByLabel('演示访问口令').fill(secret);
   await page
-    .getByRole('button', { name: role === 'admin' ? '以示例管理员体验' : '以示例开发者体验' })
+    .getByRole('button', { name: role === 'admin' ? '以体验管理员体验' : '以体验开发者体验' })
     .click();
   await expect(page).toHaveURL(/dashboard/);
 }

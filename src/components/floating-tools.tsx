@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import { GroupChat } from './group-chat';
 import { usePathname } from 'next/navigation';
-import { useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { ArrowUp, ArrowUpRight, Check, Copy, MessageCircle, QrCode, Share2, X } from 'lucide-react';
 
 const followAccount = {
@@ -55,6 +55,8 @@ function FloatingToolsBar() {
   const followButton = useRef<HTMLButtonElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const closeFollowButton = useRef<HTMLButtonElement>(null);
+  const followCloseTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const followOpenedByHover = useRef(false);
   const linkInput = useRef<HTMLInputElement>(null);
   const [open, setOpen] = useState(false);
   const [followOpen, setFollowOpen] = useState(false);
@@ -65,6 +67,33 @@ function FloatingToolsBar() {
   const [busy, setBusy] = useState(false);
   const [feedback, setFeedback] = useState('');
   const [copied, setCopied] = useState(false);
+
+  useEffect(
+    () => () => {
+      if (followCloseTimer.current) clearTimeout(followCloseTimer.current);
+    },
+    [],
+  );
+
+  function cancelFollowClose() {
+    if (followCloseTimer.current) clearTimeout(followCloseTimer.current);
+    followCloseTimer.current = null;
+  }
+
+  function scheduleFollowClose() {
+    cancelFollowClose();
+    // Allow the pointer to cross the gap between the button and QR panel.
+    followCloseTimer.current = setTimeout(() => {
+      followCloseTimer.current = null;
+      if (
+        followOpenedByHover.current &&
+        !followPanel.current?.matches(':hover') &&
+        !followButton.current?.matches(':hover') &&
+        !followPanel.current?.contains(document.activeElement)
+      )
+        followPanel.current?.hidePopover();
+    }, 180);
+  }
 
   function prepareShare() {
     if (open) return;
@@ -154,6 +183,19 @@ function FloatingToolsBar() {
           aria-expanded={followOpen}
           aria-controls={followPanelId}
           aria-haspopup="dialog"
+          onPointerEnter={(event) => {
+            if (event.pointerType !== 'mouse') return;
+            cancelFollowClose();
+            if (!followPanel.current?.matches(':popover-open')) {
+              followOpenedByHover.current = true;
+              followPanel.current?.showPopover();
+            }
+          }}
+          onPointerLeave={scheduleFollowClose}
+          onClick={() => {
+            cancelFollowClose();
+            followOpenedByHover.current = false;
+          }}
         >
           <QrCode size={20} strokeWidth={1.7} aria-hidden="true" />
           <span>关注我们</span>
@@ -256,6 +298,9 @@ function FloatingToolsBar() {
         aria-labelledby={`${followPanelId}-title`}
         aria-describedby={`${followPanelId}-description`}
         className="media-share-panel media-follow-panel"
+        onPointerEnter={cancelFollowClose}
+        onPointerLeave={scheduleFollowClose}
+        onBlurCapture={scheduleFollowClose}
         onBeforeToggle={(event) => {
           if (event.newState === 'closed' && event.currentTarget.contains(document.activeElement)) {
             followButton.current?.focus({ preventScroll: true });
@@ -264,7 +309,9 @@ function FloatingToolsBar() {
         onToggle={(event) => {
           const isOpen = event.newState === 'open';
           setFollowOpen(isOpen);
-          if (isOpen) closeFollowButton.current?.focus({ preventScroll: true });
+          if (!isOpen) cancelFollowClose();
+          if (isOpen && !followOpenedByHover.current)
+            closeFollowButton.current?.focus({ preventScroll: true });
         }}
       >
         <div className="media-share-heading">

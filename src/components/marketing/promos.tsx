@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import {
   book,
   membership,
@@ -67,10 +67,7 @@ export function BookFeatureBanner({ detail = false }: { detail?: boolean }) {
         </p>
         <strong className="book-tagline">{book.tagline}</strong>
         <p>{book.introduction}</p>
-        <div className="book-milestone">
-          {book.salesMilestone}
-          <small>{book.salesNote}</small>
-        </div>
+        <div className="book-milestone">{book.salesMilestone}</div>
         <div className="marketing-actions">
           {!detail && (
             <TrackedLink

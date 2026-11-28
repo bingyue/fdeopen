@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { usePathname, useRouter } from 'next/navigation';
 import type { ComponentProps } from 'react';
 import { loginHref } from '@/lib/return-path';

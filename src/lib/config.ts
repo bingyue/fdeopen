@@ -33,6 +33,18 @@ export function assertConfig() {
 }
 export const siteUrl = () => process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3210';
 
+/** Only the public production origin is eligible for search discovery. */
+export function isSearchIndexable() {
+  if (isDemo() || process.env.NODE_ENV !== 'production' || process.env.SEARCH_INDEXING === 'off')
+    return false;
+  try {
+    const origin = new URL(siteUrl());
+    return origin.protocol === 'https:' && origin.hostname === 'fdeopen.com';
+  } catch {
+    return false;
+  }
+}
+
 export function learningUrl() {
   try {
     const value = new URL(process.env.FDE_LEARNING_URL || '');

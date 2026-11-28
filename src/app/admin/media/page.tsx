@@ -133,7 +133,7 @@ export default async function AdminMedia({
                 <h3>{p.title}</h3>
                 <p>
                   {channels[p.channel].name} · {statusNames[p.status]} ·{' '}
-                  {p.authenticity === 'example' ? '示例内容' : '正式内容'}
+                  {p.authenticity === 'example' ? '方法参考' : '正式内容'}
                 </p>
               </div>
               <Link href={`/admin/media?edit=${p.id}`}>编辑 →</Link>
@@ -436,7 +436,7 @@ export default async function AdminMedia({
               </label>
               <label className="consent-line">
                 <input type="checkbox" name="is_example" defaultChecked={e?.is_example} />
-                示例作者
+                作者
               </label>
             </>
           )}

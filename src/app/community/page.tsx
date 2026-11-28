@@ -289,7 +289,7 @@ export default async function Home() {
             <SectionTitle
               eyebrow="FDE LAB"
               title="先体验，再开始构建"
-              description="查看原项目体验入口与示例，了解技术如何工作。"
+              description="查看原项目体验入口与参考，了解技术如何工作。"
               href="/lab"
             />
             <ResourceGrid resources={demos} />
@@ -300,7 +300,7 @@ export default async function Home() {
             <SectionTitle
               eyebrow="BUILD TOGETHER"
               title="你的下一次贡献，可以从这里开始"
-              description="一份部署记录、一个行业示例，都能让开放生态走得更远。"
+              description="一份部署记录、一个行业参考，都能让开放生态走得更远。"
               href="/build"
             />
             <ResourceGrid resources={tasks} />

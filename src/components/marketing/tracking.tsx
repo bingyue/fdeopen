@@ -1,5 +1,5 @@
 'use client';
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import type { MarketingContext, MarketingEvent } from '@/lib/marketing/events';

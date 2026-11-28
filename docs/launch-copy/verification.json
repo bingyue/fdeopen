@@ -1,0 +1,853 @@
+{
+  "checkedAt": "2026-11-27T17:44:35.116Z",
+  "base": "http://127.0.0.1:3215",
+  "checked": 169,
+  "failures": [],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/ai-project-readiness-observation",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/business-first-ai-pilot",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/industrial-experience-to-ai",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/mechanical-quoting-deep-dive",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/organization-ai-productivity",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-01-quote",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-02-trade",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-03-commerce",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-04-store",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-05-sales",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-06-knowledge",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-07-bid",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-08-education",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-09-medspa",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/articles/practice-10-diagnosis",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/authors/frontline-editorial",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/book",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/build",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/build/first-deployment",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/build/scenario-evaluation",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/build/skill-example",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/caict-2025-01",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/caict-2025-08",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/caict-2025-12",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/caict-2025-26",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/caict-2025-32",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-001",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-003",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-005",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-006",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-009",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-010",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-012",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-021",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/dw-fde-022",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/field-fde-031",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/field-fde-035",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/field-fde-056",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/field-fde-066",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/field-fde-068",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/cases/field-fde-069",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/collections",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/collections/agent-toolbox",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/collections/browser-automation",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/collections/enterprise-rag",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/collections/hundred-builds",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/collections/local-first",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/community",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/developers",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/agent-engineering",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/ai-coding",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/delivery",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/deployment",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/fde-getting-started",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/industry",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/mcp-and-skills",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/docs/rag-engineering",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/enterprise",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/follow",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/insights",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/fde-books",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/fde-career-transition",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/fde-communities-in-china",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/fde-training-and-learning",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/find-fde-experts",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/join-fdechina",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/what-is-fde",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/knowledge/what-is-fdechina",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/lab",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/lab/browser-agent",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/lab/fde-delivery",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/lab/local-model",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/lab/rag-citations",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/lab/visual-workflow",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/login",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/practice",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/practice/knowledge-eval",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/practice/marketing-review",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/practice/quotation-check",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/privacy",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/autogen",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/browser-use",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/crewai",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/dify",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/fde-skills",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/flowise",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/haystack",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/langchain",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/langflow",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/llamaindex",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/mcp-servers",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/mem0",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/ollama",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/open-webui",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/openai-agents",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/playwright-mcp",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/ragflow",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/smolagents",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/vllm",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/projects/weknora",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/caict-2025-reading-guide",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/datawhale-fde-interview-reading-guide",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/enterprise-ai-engineering-blueprint",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-01-weknora-map",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-02-weknora-extension",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-03-weknora-ecosystem",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-04-landscape",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-06-architecture",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-07-delivery",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-10-vertical-ai-30",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-11-vertical-ai-opportunities",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/research/research-12-20-scenarios-illustrated-tutorial",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/crossborder-listing",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/ecommerce-service",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/education-assistant",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/education-material",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/enterprise-analytics",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/enterprise-knowledge",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/enterprise-meeting",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/interview-notes",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/manufacturing-sop",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/medical-service",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/professional-bid",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/professional-contract",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/quality-8d",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/recruiting-match",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/retail-ops",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/retail-sop",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/review-insight",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/supplier-risk",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/trade-inquiry",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/scenarios/trade-quote",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/search?q=AI",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/agent-design",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/context-engineering",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/customer-discovery",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/delivery-handover",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/docker-deployment",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/enterprise-acceptance",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/enterprise-ai-diagnosis",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/eval-dataset-generation",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/human-in-the-loop",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/knowledge-base-design",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/mcp-design",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/observability-design",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/permission-model",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/private-deployment",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/prompt-design",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/rag-architecture",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/rag-evaluation",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/retrieval-strategy",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/roi-assessment",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/skills/workflow-design",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/start",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/terms",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/topics/engineering",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/topics/fde-delivery",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/topics/field-cases",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/topics/manufacturing",
+      "status": 200,
+      "remainingExample": false
+    },
+    {
+      "route": "/topics/organization",
+      "status": 200,
+      "remainingExample": false
+    }
+  ]
+}

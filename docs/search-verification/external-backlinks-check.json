@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-27T15:44:38.258425+00:00",
+  "results": [
+    {
+      "url": "https://www.tup.com.cn/booksCenter/book_11842501.html",
+      "status": 200,
+      "finalUrl": "https://www.tup.com.cn/booksCenter/book_11842501.html",
+      "contentType": "text/html; charset=utf-8",
+      "backlinksToSites": [],
+      "containsDomainText": {
+        "fdeopen.com": false,
+        "fdechina.ai": false
+      },
+      "note": "Checks only returned HTML; does not prove absence in WeChat client menus or other publisher pages."
+    },
+    {
+      "url": "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+      "status": 200,
+      "finalUrl": "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+      "contentType": "text/html; charset=utf-8",
+      "backlinksToSites": [],
+      "containsDomainText": {
+        "fdeopen.com": false,
+        "fdechina.ai": false
+      },
+      "note": "Checks only returned HTML; does not prove absence in WeChat client menus or other publisher pages."
+    },
+    {
+      "url": "https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd",
+      "status": 200,
+      "finalUrl": "https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd",
+      "contentType": "text/html; charset=utf-8",
+      "backlinksToSites": [],
+      "containsDomainText": {
+        "fdeopen.com": false,
+        "fdechina.ai": false
+      },
+      "note": "Checks only returned HTML; does not prove absence in WeChat client menus or other publisher pages."
+    }
+  ],
+  "editingAccess": "No configured publisher or WeChat connector. Browser inventory failed twice with timeout; no external backend changes made."
+}

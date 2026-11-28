@@ -1,5 +1,6 @@
+import { organizationId } from '@/lib/search-infrastructure';
 import { LoginLink } from '@/components/login-link';
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import { ArticleConversionBlock } from './marketing/promos';
 import { CasePractice } from './case-practice';
 import { db } from '@/lib/db';
@@ -7,7 +8,7 @@ import { mediaBookmarked } from '@/lib/reading';
 import { MediaBookmark } from './reading-controls';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { cache } from 'react';
-import { mediaPost, mediaList, mediaRedirect } from '@/lib/media-service';
+import { mediaPost, mediaPreview, mediaRedirect } from '@/lib/media-service';
 import { channels, postPath, type PublicPost } from '@/lib/media-model';
 import { siteUrl } from '@/lib/config';
 import { currentUser } from '@/lib/auth';
@@ -23,7 +24,7 @@ export async function mediaMetadata(slug: string) {
     title: post.seo_title || post.title,
     description: post.seo_description || post.summary,
     alternates: { canonical: postPath(post) },
-    robots: post.authenticity === 'example' ? { index: false, follow: true } : undefined,
+    ...(post.authenticity === 'example' ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       type: 'article',
       title: post.title,
@@ -77,7 +78,7 @@ export async function MediaArticle({
   preview?: boolean;
 }) {
   const [related, user] = await Promise.all([
-    mediaList({ channel: post.channel, limit: 4 }),
+    mediaPreview({ channel: post.channel, limit: 4 }),
     currentUser(),
   ]);
   const bookmarked = !preview && user ? await mediaBookmarked(await db(), user.id, post.id) : false;
@@ -98,13 +99,13 @@ export async function MediaArticle({
             datePublished: post.published_at,
             dateModified: post.updated_at,
             author: {
-              '@type': 'Person',
+              '@type': post.author_name === 'FDE前线' ? 'Organization' : 'Person',
               name: post.author_name,
               url: siteUrl() + '/authors/' + post.author_slug,
             },
           }
         : {}),
-      publisher: { '@type': 'Organization', name: 'FDE前线' },
+      publisher: { '@type': 'Organization', '@id': organizationId(), name: 'FDE前线' },
       ...(post.cover_id ? { image: siteUrl() + '/api/media/assets/' + post.cover_id } : {}),
     },
     {

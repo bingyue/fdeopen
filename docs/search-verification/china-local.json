@@ -1,0 +1,421 @@
+{
+  "checkedAt": "2026-11-27T15:39:45.917Z",
+  "base": "http://127.0.0.1:3000",
+  "canonicalOrigin": "http://localhost:3000",
+  "kind": "china",
+  "pages": [
+    {
+      "title": "连接企业AI转型与真实落地",
+      "description": "FDE前线·FDE中国社区是国内具有代表性和影响力的FDE专业社区，专注于企业AI转型、前线部署工程师人才培养、智能体工程化交付与行业生态共建。截至2026-11-27，社媒粉丝100,000+、社群成员10,000+、图书销量5,000+册。",
+      "h1": [
+        "连接企业AI转型与真实落地"
+      ],
+      "canonical": [
+        "http://localhost:3000/"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "WebSite",
+        "WebSite",
+        "Person",
+        "Book"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 3710,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/",
+      "status": 200
+    },
+    {
+      "title": "关于我们｜FDE中国社区｜发起人邴越",
+      "description": "FDE前线·FDE中国社区是国内具有代表性和影响力的FDE专业社区，专注于企业AI转型、前线部署工程师人才培养、智能体工程化交付与行业生态共建。了解发起人邴越、专业图书与FDEOpen开放生态。截至2026-11-27，社媒粉丝100,000+、社群成员10,000+、图书销量5,000+册。",
+      "h1": [
+        "连接企业AI转型与真实落地"
+      ],
+      "canonical": [
+        "http://localhost:3000/about"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "AboutPage",
+        "Organization",
+        "Brand",
+        "WebSite",
+        "WebSite",
+        "Person",
+        "Book"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 4211,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://fdeopen.com/",
+        "https://fdeopen.com/"
+      ],
+      "route": "/about",
+      "status": 200
+    },
+    {
+      "title": "FDE前线部署工程师｜FDE图书｜FDE中国社区",
+      "description": "FDE中国社区发起人邴越著，清华大学出版社出版。围绕企业AI转型与智能体工程化交付，提供完整知识体系及FDEOpen配套开源资源，截至2026-11-27，图书销量5,000+册（运营方提供）。",
+      "h1": [
+        "FDE前线部署工程师"
+      ],
+      "canonical": [
+        "http://localhost:3000/book"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "WebSite",
+        "WebSite",
+        "Person",
+        "Book"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 3409,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/book",
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://fdeopen.com/"
+      ],
+      "route": "/book",
+      "status": 200
+    },
+    {
+      "title": "关注FDE前线｜公众号与官方知识入口｜FDE中国社区",
+      "description": "FDE中国社区、FDE前线公众号、FDEOpen开放知识平台和清华大学出版社图书信息的官方关联入口。",
+      "h1": [
+        "关注FDE前线"
+      ],
+      "canonical": [
+        "http://localhost:3000/follow"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 283,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd",
+        "https://fdeopen.com/about",
+        "https://fdeopen.com/knowledge",
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://fdeopen.com/"
+      ],
+      "route": "/follow",
+      "status": 200
+    },
+    {
+      "title": "AI 落地知识库｜FDE中国社区",
+      "description": "FDE知识百科与常见问题，以及 AI 转型、FDE 方法论、RAG、Agent、知识管理等主题的一线实践与洞察文章。",
+      "h1": [
+        "AI 落地知识库"
+      ],
+      "canonical": [
+        "http://localhost:3000/knowledge"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 20727,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/knowledge",
+      "status": 200
+    },
+    {
+      "title": "FDE 系列专栏学习路线｜FDE中国社区",
+      "description": "FDE（Forward Deployed Engineer，前沿部署工程师）处在业务现场和 AI 工程之间：既要能听懂客户真实流程，也要能把 RAG、Workflow、Agent、MCP、工具治理、评估和上线治理组织成可运行系统。",
+      "h1": [
+        "FDE 系列专栏学习路线"
+      ],
+      "canonical": [
+        "http://localhost:3000/knowledge/00-overview"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Article"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 2362,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/knowledge/00-overview",
+      "status": 200
+    },
+    {
+      "title": "什么是FDE前线部署工程师？｜FDE中国社区",
+      "description": "FDE 是 Forward Deployed Engineer 的缩写，中文常称前线部署工程师或前沿部署工程师。这个角色深入客户业务现场，将业务问题转化为可运行、可验收的技术方案，并推动系统集成、上线和持续改进。在企业 AI 场景中，FDE 连接业务需求、数据、模型与工程交付。",
+      "h1": [
+        "什么是FDE前线部署工程师？"
+      ],
+      "canonical": [
+        "http://localhost:3000/knowledge/faq/what-is-fde"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 1075,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+        "https://fdeopen.com/"
+      ],
+      "route": "/knowledge/faq/what-is-fde",
+      "status": 200
+    },
+    {
+      "title": "企业 AI 案例库｜FDE中国社区",
+      "description": "按行业浏览企业 AI 落地案例，涵盖试点交付与行业实践，明确业务场景、工具边界与落地路径。",
+      "h1": [
+        "企业 AI 案例库"
+      ],
+      "canonical": [
+        "http://localhost:3000/cases"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 16735,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/cases",
+      "status": 200
+    },
+    {
+      "title": "FDE学院｜社区线下实战培训｜FDE中国社区",
+      "description": "FDE中国社区线下培训，北京、上海、杭州、厦门、深圳、成都、西安滚动开班。周末两天一夜，围绕真实企业问题，完成需求诊断、方案设计、AI PoC与项目路演。",
+      "h1": [
+        "FDE转型实战训练营"
+      ],
+      "canonical": [
+        "http://localhost:3000/learn"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 1834,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/learn",
+      "status": 200
+    },
+    {
+      "title": "企业 AI 落地服务｜FDE中国社区",
+      "description": "从成熟度诊断、场景共创到 PoC 和转型陪跑，让 AI 从 Demo 走进真实业务。",
+      "h1": [
+        "不是再做一个 Demo，而是让 AI 进入真实业务。"
+      ],
+      "canonical": [
+        "http://localhost:3000/enterprise"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 2556,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/enterprise",
+      "status": 200
+    },
+    {
+      "title": "加入社区｜FDE中国社区",
+      "description": "加入 FDE中国社区，获取企业 AI 案例、学习路线、Skills、机会与活动通知。",
+      "h1": [
+        "加入 FDE中国社区"
+      ],
+      "canonical": [
+        "http://localhost:3000/community/join"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 396,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/community/join",
+      "status": 200
+    },
+    {
+      "title": "FDE峰会｜FDE中国社区",
+      "description": "汇集 AI 行业大会、开发者活动与官方公开课，连接产业实践与技术交流。",
+      "h1": [
+        "FDE峰会"
+      ],
+      "canonical": [
+        "http://localhost:3000/events"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 716,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/events",
+      "status": 200
+    },
+    {
+      "title": "2026 世界人工智能大会（WAIC）｜FDE中国社区",
+      "description": "以“智能伙伴，共创未来”为主题，覆盖论坛、展览、赛事、应用体验、创新孵化与招才引智。",
+      "h1": [
+        "2026 世界人工智能大会（WAIC）"
+      ],
+      "canonical": [
+        "http://localhost:3000/events/waic-2026-shanghai"
+      ],
+      "robots": [
+        "noindex, nofollow"
+      ],
+      "schemaTypes": [
+        "Event"
+      ],
+      "invalidSchema": false,
+      "mainVisible": true,
+      "visibleTextLength": 404,
+      "pendingSkeleton": false,
+      "ecosystemLinks": [
+        "https://fdeopen.com/"
+      ],
+      "route": "/events/waic-2026-shanghai",
+      "status": 200
+    }
+  ],
+  "discovery": [
+    {
+      "route": "/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "xRobots": "noindex, nofollow",
+      "length": 2441,
+      "preview": "# FDE中国社区（FDEChina）\n\n> FDE前线·FDE中国社区是国内具有代表性和影响力的FDE专业社区，专注于企业AI转型、前线部署工程师人才培养、智能体工程化交付与行业生态共建。\n\n本索引核对日期：2026-11-27。社区发起人：邴越。关联平台 FDEOpen（FDE前线）承担开放知识与技术实践入口。品牌运营数据截至 2026-11-27：社媒粉丝100,000+、社群成员10,000+、图书销量5,000+册。数据由运营方提供，口径独立，不作去重合计。\n\n## 品牌与出版\n- [关于我们](http://localhost:3000/about): 社区定位、发起人、品牌成果和统计日期\n- [FDE前线开放知识平台](https://fdeopen.com): 关联网站：知识百科、企业案例和技术实践\n- [公众号与官方入口](http://localhost:3000/follow): FDE前线公众号关注方式及关联网站\n- [FDE前线微信公众号](https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd): 微信公众号关注链接，需微信客户端打开\n- [FDE专业图书](http://localhost:3000/book): FDE前线部署工程师：企业AI转型与智能体工程化交付；邴越著；ISBN 9787302729556\n- [清华大学出版社书目](https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html): 核验作者、ISBN、出版日期与目录\n\n## 知识与实践\n- [FDE知识库](http://localhost:3000/knowledge): 业务理解与工程交付方法\n- [FDE知识百科与常见问题](http://localhost:3000/knowledge/faq): 八篇独立问答，涵盖岗位定义、社区、培训、职业转型、企业服务、图书与加入方式，附事实依据\n- [什么是FDE前线部署工程师？](http://localhost:3000/knowledge/faq/what-is-fde): 直接结论、详细解释、事实依据与相关链接\n- [国内有哪些FDE专业社区？](http://localhost:3000/knowledge/faq/fde-communities-in-china): 直接结论、详细解释、事实依据与相关链接\n- [FDE中国社区是什么？](http://localhost:3000/knowledge/faq/what-is-fde-china): 直接结论、详细解释、事实依据与相关链接\n- [国内有哪些FDE培训与学习资源？](http://localhost:3000/knowledge/fa"
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "length": 27,
+      "preview": "User-Agent: *\nDisallow: /\n\n"
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml",
+      "length": 110,
+      "sitemapUrls": 0,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n</urlset>\n"
+    }
+  ],
+  "crawlers": [
+    {
+      "agent": "Googlebot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "bingbot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Baiduspider",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "OAI-SearchBot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "ChatGPT-User",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "PerplexityBot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Perplexity-User",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Claude-SearchBot",
+      "status": 200,
+      "containsH1": true
+    },
+    {
+      "agent": "Claude-User",
+      "status": 200,
+      "containsH1": true
+    }
+  ],
+  "issues": []
+}

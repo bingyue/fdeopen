@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/intent-link';
 import Image from 'next/image';
 import { ArrowUpRight, ArrowRight } from 'lucide-react';
 import {
@@ -66,15 +66,13 @@ export function PostMeta({ post }: { post: PublicPost }) {
   return (
     <div className="post-meta">
       <span>{post.author_name || 'FDE前线'}</span>
-      <span>·</span>
-      {post.authenticity === 'example' ? (
-        <span className="example-label">示例内容</span>
-      ) : (
-        <time dateTime={post.published_at || undefined}>
-          {post.published_at
-            ? new Date(post.published_at).toLocaleDateString('zh-CN', { timeZone: 'Asia/Shanghai' })
-            : ''}
-        </time>
+      {post.authenticity !== 'example' && post.published_at && (
+        <>
+          <span>·</span>
+          <time dateTime={post.published_at}>
+            {new Date(post.published_at).toLocaleDateString('zh-CN', { timeZone: 'Asia/Shanghai' })}
+          </time>
+        </>
       )}
       {post.authenticity === 'sourced' && <span>来源整理</span>}
       {post.sponsored && <span className="sponsor-label">商业合作</span>}
@@ -165,7 +163,7 @@ export function Provenance({ post }: { post: PublicPost }) {
       </strong>
       <p>
         {post.authenticity === 'example'
-          ? '本文为功能与版式演示内容，不代表真实采访、已核实企业实践或实际经营结果。'
+          ? '本文用于方法讨论与方案推演，不代表已核实企业实践或实际经营结果。'
           : post.authenticity === 'sourced'
             ? '本文依据公开资料整理。企业实践与效果数字为材料披露，本站未进行独立项目审计；文中的分析、推断与交付建议不代表原项目实际执行。'
             : post.authenticity === 'anonymous'

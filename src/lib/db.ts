@@ -1,4 +1,4 @@
-import { PGlite } from '@electric-sql/pglite';
+import type { PGlite } from '@electric-sql/pglite';
 import postgres from 'postgres';
 import { readFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
@@ -49,6 +49,7 @@ export async function migrate(db: DB, rls = false) {
     '010_marketing_metrics.sql',
     '011_media_channels.sql',
     '012_frontline_byline.sql',
+    '013_launch_copy.sql',
   ]) {
     if ((await db.query('SELECT version FROM schema_migrations WHERE version=$1', [file])).length)
       continue;
@@ -68,6 +69,7 @@ export async function db(): Promise<DB> {
         const dir = process.env.DEMO_DATA_DIR || '.data/fdeopen';
         if (dir !== 'memory://')
           await mkdir(path.resolve(/* turbopackIgnore: true */ dir), { recursive: true });
+        const { PGlite } = await import('@electric-sql/pglite');
         const pg = new PGlite(
           dir === 'memory://' ? undefined : path.resolve(/* turbopackIgnore: true */ dir),
         );
