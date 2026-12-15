@@ -120,10 +120,10 @@ function GroupChatControl({ floating }: { floating: boolean }) {
           <p role="status">二维码暂时无法加载，请刷新重试。</p>
         ) : (
           <Image
-            src="/marketing/wechat-group-20261210.jpg"
+            src="/marketing/wechat-group-20261215.jpg"
             alt="FDE 微信交流群二维码"
-            width={815}
-            height={804}
+            width={797}
+            height={817}
             unoptimized
             onError={() => setFailed(true)}
           />
